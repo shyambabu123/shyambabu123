@@ -1,10 +1,8 @@
-- 👋 Hi, I’m @shyambabu123
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+Aspiring Full Stack Developer | MERN | AI Engineering
 
-<!---
-shyambabu123/shyambabu123 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Web Foundation: HTML · CSS · Tailwind · Git · Vercel
+JavaScript Mastery: JavaScript · DOM · Fetch · localStorage
+React Development: React · Hooks · Context · React Router
+MERN Stack: Node.js · Express · MongoDB · Mongoose · React
+AI Engineering: LLM APIs · Vercel AI SDK · Zod · RAG · Chroma · Pinecone
+DSA, system design, Git and GitHub
